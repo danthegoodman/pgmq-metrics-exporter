@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       # Tool versions come from mise.toml.
-      - uses: jdx/mise-action@v2
+      - uses: jdx/mise-action@v5
         with:
           install_args: rust
       - uses: Swatinem/rust-cache@v2
@@ -34,7 +34,7 @@ jobs:
         working-directory: e2e
     steps:
       - uses: actions/checkout@v5
-      - uses: jdx/mise-action@v2
+      - uses: jdx/mise-action@v5
         with:
           install_args: node pnpm
       - run: pnpm install --frozen-lockfile
@@ -46,7 +46,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
-      - uses: jdx/mise-action@v2
+      - uses: jdx/mise-action@v5
         with:
           install_args: rust node
       - uses: Swatinem/rust-cache@v2
@@ -58,7 +58,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
-      - uses: jdx/mise-action@v2
+      - uses: jdx/mise-action@v5
         with:
           install_args: node
       - run: node e2e/smoke.ts
