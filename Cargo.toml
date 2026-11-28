@@ -1,6 +1,6 @@
 [package]
 name = "pgmq-metrics-exporter"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2024"
 description = "Prometheus / OpenMetrics exporter for pgmq (Postgres message queue)"
 license = "MIT"
