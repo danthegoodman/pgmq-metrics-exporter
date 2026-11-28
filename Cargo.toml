@@ -1,0 +1,32 @@
+[package]
+name = "pgmq-metrics-exporter"
+version = "0.1.0"
+edition = "2024"
+description = "Prometheus / OpenMetrics exporter for pgmq (Postgres message queue)"
+license = "MIT"
+readme = "README.md"
+keywords = ["pgmq", "postgres", "prometheus", "openmetrics", "exporter"]
+categories = ["command-line-utilities", "database"]
+
+[dependencies]
+anyhow = "1.0.105"
+aws-config = { version = "1.13.4", features = ["behavior-version-latest"] }
+aws-sdk-rds = "1.165.0"
+axum = "0.8.9"
+mime = "0.3"
+prometheus-client = "0.26"
+sqlx = { version = "0.9.1", default-features = false, features = ["runtime-tokio", "tls-rustls-ring-native-roots", "postgres"] }
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread", "signal", "time"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter", "json"] }
+
+[dev-dependencies]
+http-body-util = "0.1.5"
+tokio = { version = "1.54.1", features = ["test-util", "macros", "rt-multi-thread"] }
+tower = { version = "0.5.3", features = ["util"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

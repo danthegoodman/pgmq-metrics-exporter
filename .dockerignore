@@ -1,0 +1,7 @@
+target
+.git
+.github
+.idea
+*.md
+e2e
+docs

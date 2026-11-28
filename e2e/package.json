@@ -1,0 +1,23 @@
+{
+  "name": "pgmq-metrics-exporter-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc",
+    "format": "oxfmt --write \"**/*.ts\"",
+    "format:check": "oxfmt --check \"**/*.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.80.0",
+    "typescript": "^7.1.0-beta"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.21.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.21.0"
+}
