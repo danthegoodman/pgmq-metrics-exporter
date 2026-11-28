@@ -23,5 +23,4 @@ RUN touch src/main.rs src/lib.rs && cargo build --release --locked
 FROM gcr.io/distroless/cc-debian13:nonroot
 COPY --from=build /src/target/release/pgmq-metrics-exporter /usr/local/bin/pgmq-metrics-exporter
 EXPOSE 9090
-USER nonroot:nonroot
 ENTRYPOINT ["/usr/local/bin/pgmq-metrics-exporter"]
