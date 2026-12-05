@@ -146,9 +146,9 @@ dependencies = [
 
 [[package]]
 name = "aws-sdk-rds"
-version = "1.165.0"
+version = "1.166.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c35ad38a989ad27553231f3910257f945c5798fa7419a6fc86182b9ce36f0aae"
+checksum = "c91cbe245c62d1d114a9b39723596d26405ae00deb68aa85db2e83346753b7ad"
 dependencies = [
  "arc-swap",
  "aws-credential-types",
